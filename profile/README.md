@@ -28,7 +28,7 @@
 
 A **ThundeRatz** é uma equipe universitária de robótica formada por estudantes da Poli-USP. Desenvolvemos robôs, sistemas embarcados e soluções de software para competições, pesquisa e formação prática em engenharia.
 
-Nossa organização reúne projetos criados ao longo da história da equipe — de bibliotecas para microcontroladores a ferramentas de simulação, visão computacional, controle e infraestrutura. Compartilhamos parte desse conhecimento em código aberto para que outras pessoas possam aprender, reutilizar e contribuir.
+Nossa organização reúne projetos criados ao longo da história da equipe – de bibliotecas para microcontroladores a ferramentas de simulação, visão computacional, controle e infraestrutura. Compartilhamos parte desse conhecimento em código aberto para que outras pessoas possam aprender, reutilizar e contribuir.
 
 ## O que fazemos
 
