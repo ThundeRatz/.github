@@ -10,12 +10,14 @@
 
 <p align="center">
   <a href="https://thunderatz.org/">Site</a> ·
+  <a href="https://www.youtube.com/@thunderatz">Youtube</a> ·
   <a href="https://www.instagram.com/thunderatz/">Instagram</a> ·
   <a href="https://www.linkedin.com/company/thunderatz-equipe-de-rob-tica/">LinkedIn</a> ·
   <a href="mailto:contato@thunderatz.org">Contato</a>
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" alt="C" />
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" alt="C++" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
